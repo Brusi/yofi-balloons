@@ -29,9 +29,9 @@ const CATEGORY_GALLERIES = {
     title: "בת / בר מצווה",
     desc: "עיצובי בלונים וקירות צילום יוקרתיים – חישוקים, קשתות ושערים בהתאמה מלאה לקונספט האירוע.",
     images: [
+      { src: "assets/images/event-bat-mitzvah.webp", alt: "קיר צילום לבת מצווה בגווני ורוד פודרה ולבן עם ספרות מוארות 12" },
       { src: "assets/images/gallery/bar-bat-mitzvah/01-arch-olive-13.webp", alt: "קשת בלונים אורגנית בירוק זית, זהב ושמנת עם ספרות 13 לבר מצווה" },
       { src: "assets/images/gallery/bar-bat-mitzvah/02-hoop-purple-12.jpg", alt: "חישוק בלונים חגיגי בגינה בגווני סגול ולבן עם ספרות 12 לבת מצווה" },
-      { src: "assets/images/gallery/bar-bat-mitzvah/03-wall-pink-12.jpg", alt: "עיצוב בת מצווה עם ספרות 12 כסופות ובסיס ורוד פנינה על קיר עץ" },
       { src: "assets/images/gallery/bar-bat-mitzvah/04-columns-hearts-12.jpg", alt: "עמודי בלונים לבת מצווה עם ספרות 12 כסופות ולבבות בגווני ורוד עתיק וזהב" },
       { src: "assets/images/gallery/bar-bat-mitzvah/05-entrance-arch-12.jpg", alt: "שער בלונים בכניסה לאירוע בת מצווה בגווני תכלת, ורוד ולבן עם ספרות 12" },
       { src: "assets/images/gallery/bar-bat-mitzvah/06-black-gold-12.jpg", alt: "מעמד בלוני ספרות 12 כסופות עם כתר ובסיס שחור וזהב כרום לבת מצווה" },
