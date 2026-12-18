@@ -975,92 +975,6 @@ textarea {
   transform: scale(1.3);
 }
 
-/* Authentic WhatsApp Screenshots Gallery */
-.testimonial-screenshots {
-  margin-top: 56px;
-}
-
-.testimonial-screenshots-head {
-  text-align: center;
-  margin-bottom: 28px;
-}
-
-.testimonial-screenshots-head p {
-  margin: 0;
-  color: var(--text-muted);
-  font-size: 0.98rem;
-}
-
-.wa-screenshots-grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 20px;
-}
-
-.wa-shot-card {
-  display: flex;
-  flex-direction: column;
-  padding: 10px 10px 12px;
-  border: 1px solid #dfd7cc;
-  border-radius: 22px;
-  background-color: #ffffff;
-  box-shadow: var(--shadow-soft);
-  cursor: pointer;
-  text-align: right;
-  font-family: inherit;
-  transition: transform 0.32s ease, box-shadow 0.32s ease, border-color 0.32s ease;
-}
-
-.wa-shot-card:hover,
-.wa-shot-card:focus-visible {
-  transform: translateY(-4px);
-  box-shadow: var(--shadow-card);
-  border-color: var(--accent-taupe);
-}
-
-.wa-shot-frame {
-  width: 100%;
-  aspect-ratio: 9 / 17.5;
-  border-radius: 15px;
-  overflow: hidden;
-  background-color: #efeae2;
-  border: 1px solid #ece6dd;
-}
-
-.wa-shot-frame img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: top center;
-  transition: transform 0.45s ease;
-}
-
-.wa-shot-card:hover .wa-shot-frame img,
-.wa-shot-card:focus-visible .wa-shot-frame img {
-  transform: scale(1.03);
-}
-
-.wa-shot-meta {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px;
-  padding: 10px 4px 0;
-}
-
-.wa-shot-name {
-  font-size: 0.94rem;
-  font-weight: 500;
-  color: var(--text-dark);
-}
-
-.wa-shot-zoom {
-  font-size: 0.82rem;
-  font-weight: 500;
-  color: var(--accent-taupe-dark);
-  white-space: nowrap;
-}
-
 /* ==========================================================================
    PAGE 6: Why Us
    ========================================================================== */
@@ -1638,11 +1552,6 @@ textarea {
     grid-template-columns: repeat(2, 1fr);
   }
 
-  .wa-screenshots-grid {
-    grid-template-columns: repeat(2, 1fr);
-    gap: 16px;
-  }
-
   .whyus-grid {
     grid-template-columns: 1fr;
     gap: 36px;
@@ -1720,36 +1629,6 @@ textarea {
 
   .wa-chat-body {
     padding: 18px 16px 20px;
-  }
-
-  .testimonial-screenshots {
-    margin-top: 42px;
-  }
-
-  .wa-screenshots-grid {
-    grid-template-columns: repeat(2, 1fr);
-    gap: 12px;
-  }
-
-  .wa-shot-card {
-    padding: 7px 7px 10px;
-    border-radius: 18px;
-  }
-
-  .wa-shot-frame {
-    border-radius: 12px;
-  }
-
-  .wa-shot-meta {
-    padding: 8px 2px 0;
-  }
-
-  .wa-shot-name {
-    font-size: 0.84rem;
-  }
-
-  .wa-shot-zoom {
-    font-size: 0.74rem;
   }
 
   .form-row {

@@ -29,61 +29,66 @@ const CATEGORY_GALLERIES = {
     title: "בת / בר מצווה",
     desc: "עיצובי בלונים וקירות צילום יוקרתיים – חישוקים, קשתות ושערים בהתאמה מלאה לקונספט האירוע.",
     images: [
-      { src: "assets/images/event-bat-mitzvah.webp", alt: "קיר צילום לבת מצווה בגווני ורוד פודרה ולבן עם ספרות מוארות 12" },
-      { src: "assets/images/gallery-sage-12.webp", alt: "קיר צילום לבת מצווה בגווני מרווה וזהב עם ספרות מוארות 12" },
-      { src: "assets/images/service-photowall-12.webp", alt: "קיר צילום פודרה וזהב לבת מצווה 12" },
-      { src: "assets/images/gallery-purple-12.webp", alt: "חישוק בלונים סגול וכסף בגינה לבת מצווה 12" },
-      { src: "assets/images/vision-hoop-12.webp", alt: "חישוק בלונים כחול וזהב לבת/בר מצווה 12" }
+      { src: "assets/images/gallery/bar-bat-mitzvah/01-arch-olive-13.webp", alt: "קשת בלונים אורגנית בירוק זית, זהב ושמנת עם ספרות 13 לבר מצווה" },
+      { src: "assets/images/gallery/bar-bat-mitzvah/02-hoop-purple-12.jpg", alt: "חישוק בלונים חגיגי בגינה בגווני סגול ולבן עם ספרות 12 לבת מצווה" },
+      { src: "assets/images/gallery/bar-bat-mitzvah/03-wall-pink-12.jpg", alt: "עיצוב בת מצווה עם ספרות 12 כסופות ובסיס ורוד פנינה על קיר עץ" },
+      { src: "assets/images/gallery/bar-bat-mitzvah/04-columns-hearts-12.jpg", alt: "עמודי בלונים לבת מצווה עם ספרות 12 כסופות ולבבות בגווני ורוד עתיק וזהב" },
+      { src: "assets/images/gallery/bar-bat-mitzvah/05-entrance-arch-12.jpg", alt: "שער בלונים בכניסה לאירוע בת מצווה בגווני תכלת, ורוד ולבן עם ספרות 12" },
+      { src: "assets/images/gallery/bar-bat-mitzvah/06-black-gold-12.jpg", alt: "מעמד בלוני ספרות 12 כסופות עם כתר ובסיס שחור וזהב כרום לבת מצווה" },
+      { src: "assets/images/gallery/bar-bat-mitzvah/07-blue-crown-13.jpg", alt: "מעמד בלוני ספרות 13 לבר מצווה עם כתר זהב ובסיס כחול וכסף" }
     ]
   },
   "brit": {
     title: "ברית / בריתה",
     desc: "עיצובים עדינים ואלגנטיים בגוונים רכים ליצירת אווירה מרגשת ומושלמת ביום המיוחד שלכם.",
     images: [
-      { src: "assets/images/event-brit.webp", alt: "חישוק בלונים בגווני תכלת, כחול ושמנת עם קוביות BABY לברית" },
-      { src: "assets/images/hero-garland.webp", alt: "קשת בלונים אורגנית בגווני מרווה, שמנת וזהב" },
-      { src: "assets/images/service-space-flowers.webp", alt: "עיצוב חלל ושולחן עדין עם פרחים בגווני ורוד בהיר" },
-      { src: "assets/images/service-arch-9.webp", alt: "קשת בלונים רכה בגווני שמפניה ופודרה" }
+      { src: "assets/images/event-brit.webp", alt: "חישוק בלונים בגווני תכלת, כחול ושמנת עם קוביות BABY לברית" }
     ]
   },
   "bouquets": {
     title: "זרי בלונים",
     desc: "זרי בלונים מעוצבים בקפידה – הדרך המושלמת לרגש, להפתיע ולשמח בהתאמה אישית לכל אירוע.",
     images: [
-      { src: "assets/images/event-bouquet-10.webp", alt: "בלוני ספרות רוז גולד 10 בעיצוב עדין עם פרפרים" },
-      { src: "assets/images/gallery-mauve-8.webp", alt: "זר בלונים רוז גולד וסגול מטאלי" },
-      { src: "assets/images/vision-bouquet-18.webp", alt: "זר בלונים כחול וכסף ליום הולדת 18" },
-      { src: "assets/images/service-bouquet-12.webp", alt: "מעמד בלונים חגיגי ליום הולדת 12" }
+      { src: "assets/images/gallery/bouquets/01-hollow-heart.jpg", alt: "סידור בלון לב חלול בגוון ורוד עתיק עם בלוני הליום רוז גולד ושמנת" },
+      { src: "assets/images/gallery/bouquets/02-red-white-hearts.jpg", alt: "צמד זרי בלונים עומדים באדום ולבן פנינה עם לבבות כסף ומתנת בלונים" },
+      { src: "assets/images/gallery/bouquets/03-star-helium-bouquet.jpg", alt: "זר בלוני הליום בסגול וזהב עם מרכז שולחן כוכב כסוף" },
+      { src: "assets/images/gallery/bouquets/04-gold-gift-bouquet.jpg", alt: "מתנת בלונים בזהב כרום וסרט כסוף עם זר בלוני הליום בכחול וזהב" },
+      { src: "assets/images/gallery/bouquets/05-blue-gift-bouquet.jpg", alt: "מתנת בלונים בכחול רויאל וזהב עם בלוני הליום תואמים" }
     ]
   },
   "birthday": {
     title: "הפתעת יום הולדת",
     desc: "עיצובי הפתעה מרשימים ומשמחים שיוצרים רגעים של התרגשות אמיתית לכל גיל.",
     images: [
-      { src: "assets/images/event-birthday-9.webp", alt: "קשת בלונים רוז גולד ליום הולדת 9" },
-      { src: "assets/images/whyus-gold-50.webp", alt: "עיצוב בלונים זהב שמפניה וכתר ליום הולדת 50" },
-      { src: "assets/images/service-hoop-80.webp", alt: "חישוק בלונים כחול וזהב ליום הולדת 80" },
-      { src: "assets/images/contact-rosegold.webp", alt: "בלוני ספרות רוז גולד ולבן פנינה ליום הולדת" }
+      { src: "assets/images/gallery/birthday/01-room-blue-18.jpg", alt: "הפתעת יום הולדת 18 בסלון בגווני כחול, כסף וזהב עם כתר ומתנת בלונים" },
+      { src: "assets/images/gallery/birthday/02-room-blush-17.jpg", alt: "הפתעת יום הולדת 17 בסלון בגווני ורוד בייבי, לבן ורוז גולד עם לב ענק" },
+      { src: "assets/images/gallery/birthday/03-room-lilac-43.jpg", alt: "הפתעת יום הולדת 43 בסלון בגווני לילך, סגול, זהב וכסף עם כתר וכוכב" },
+      { src: "assets/images/gallery/birthday/04-arch-pink-9.jpg", alt: "קשת בלונים אורגנית ליום הולדת 9 בגווני ורוד עתיק, שמנת וזהב כרום" },
+      { src: "assets/images/gallery/birthday/05-hoop-navy-80.jpg", alt: "חישוק בלונים חגיגי בכחול כהה וזהב עם ספרות 80 כסופות" },
+      { src: "assets/images/gallery/birthday/06-room-pink-30.jpg", alt: "הפתעת יום הולדת 30 בבית עם בלוני ספרות כסופים ובלוני הליום בתקרה" },
+      { src: "assets/images/gallery/birthday/07-happy-birthday-room.jpg", alt: "הפתעת יום הולדת בבית עם אותיות HAPPY BIRTHDAY, מתנת בלונים והליום בתקרה" }
     ]
   },
   "custom-balloons": {
     title: "בלונים מעוצבים",
     desc: "בלונים יוקרתיים עם הקדשות אישיות, שילובי כרום וסטייל ייחודי לכל אירוע מיוחד.",
     images: [
-      { src: "assets/images/event-crowns.webp", alt: "צמד מעמדי בלונים יוקרתיים בגווני זהב ולבן עם כתר" },
-      { src: "assets/images/whyus-gold-50.webp", alt: "בלוני כתר ושמפניה בגווני זהב ולבן" },
-      { src: "assets/images/service-centerpiece.webp", alt: "עיצוב שולחן עם בלון כוכב כסוף ובלוני לילך" },
-      { src: "assets/images/service-hoop-80.webp", alt: "חישוק בלונים יוקרתי בגווני כחול וזהב" }
+      { src: "assets/images/gallery/custom-balloons/01-gold-crowns.jpg", alt: "צמד מרכזי שולחן מעוצבים עם כתרי זהב על בסיס כרום זהב ולבן" },
+      { src: "assets/images/whyus-gold-50.webp", alt: "עיצוב בלונים יוקרתי ליום הולדת 50 בגווני זהב שמפניה ולבן עם כתר ובקבוק שמפניה" },
+      { src: "assets/images/gallery/custom-balloons/02-luxury-50-crowns.jpg", alt: "עיצוב בלונים יוקרתי לספרות 50 בשחור וזהב עם צמד כתרים מוזהבים" },
+      { src: "assets/images/gallery/custom-balloons/03-sculpted-bow-15.jpg", alt: "עיצוב בלונים יוקרתי עם פפיון רוז גולד מפוסל וספרות 15 בלבן מט" },
+      { src: "assets/images/gallery/custom-balloons/04-themed-spongebob-26.jpg", alt: "עיצוב בלונים נושאי מותאם אישית עם בלוני בובספוג וספרות 26 בכסף וצהוב" }
     ]
   },
   "corporate": {
     title: "עיצוב אירועים עסקיים",
     desc: "עיצוב חלל בהתאמה אישית, בלונים ממותגים ושילוב צבעי המותג לשפה עיצובית מדויקת.",
     images: [
-      { src: "assets/images/event-corporate.webp", alt: "עיצוב שולחן וחלל אלגנטי עם פרחים ובלוני הליום זהב ולבן" },
-      { src: "assets/images/service-space-flowers.webp", alt: "עיצוב חלל ושולחנות אלגנטי לאירוע" },
-      { src: "assets/images/hero-garland.webp", alt: "קשת בלונים אלגנטית בגווני מרווה, שמנת וזהב" },
-      { src: "assets/images/service-hoop-80.webp", alt: "חישוק בלונים ממותג לכניסה לאירוע" }
+      { src: "assets/images/gallery/corporate/01-venue-orbs-tables.webp", alt: "עיצוב שולחנות אירוע עם ראנר ירוק מרווה, ורדים ורודים ובלוני הליום זהב ולבן" },
+      { src: "assets/images/gallery/corporate/02-hall-round-tables.webp", alt: "אולם אירועים מעוצב עם שולחנות לבנים, ראנר מרווה ובלוני לב וכוכב" },
+      { src: "assets/images/gallery/corporate/03-long-table-orbs.webp", alt: "שולחן אירוע ארוך מעוצב עם בלוני זהב ולבן וסידורי פרחים" },
+      { src: "assets/images/gallery/corporate/04-centerpiece-pink-roses.webp", alt: "מרכז שולחן אלגנטי עם ורדים ורודים, אקליפטוס ואגרטלי זכוכית" },
+      { src: "assets/images/gallery/corporate/05-centerpiece-white-roses.webp", alt: "מרכז שולחן עם ורדים לבנים, אקליפטוס וסרטי זהב על פלטת עץ" }
     ]
   }
 };
@@ -121,25 +126,6 @@ const TESTIMONIALS = [
       "בוקר טוב, תודה. ההפתעה הייתה מדהימה 💛🩵 יש לך עמוד אינסטגרם?"
     ],
     reply: "באהבה 🤍 איזה משמח! תהנו ושבת שלום 💫"
-  }
-];
-
-const TESTIMONIAL_SCREENSHOTS = [
-  {
-    src: "assets/images/testimonial-yaakov.jpg",
-    alt: "צילום מסך וואטסאפ מיעקב סודרי – הייתה הפתעה אדירה, תודה רבה יצא מושלם"
-  },
-  {
-    src: "assets/images/testimonial-michelle.jpg",
-    alt: "צילום מסך וואטסאפ ממישל עם תמונת עיצוב הבלונים – תודה אלופה יצא מהמם, מרשים מאוד שווה את הכסף"
-  },
-  {
-    src: "assets/images/testimonial-osnat-1.jpg",
-    alt: "צילום מסך וואטסאפ מאסנת פרס גלבוע – וואאווווו יפית אין מילים, תודה רבה"
-  },
-  {
-    src: "assets/images/testimonial-osnat-2.jpg",
-    alt: "צילום מסך וואטסאפ המשך מאסנת פרס גלבוע – ההפתעה הייתה מדהימה, יש לך עמוד אינסטגרם?"
   }
 ];
 
@@ -383,19 +369,6 @@ function initGalleryModal() {
         title,
         desc,
         images: [{ src, alt: title }]
-      });
-    });
-  });
-
-  // Authentic WhatsApp testimonial screenshots
-  document.querySelectorAll("[data-testimonial-shot]").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      const idx = Number.parseInt(btn.getAttribute("data-testimonial-shot") || "0", 10);
-      openModal({
-        title: "מה לקוחות אומרים עלי",
-        desc: "צילומי מסך אמיתיים מהודעות וואטסאפ של לקוחות",
-        images: TESTIMONIAL_SCREENSHOTS,
-        startIndex: Number.isNaN(idx) ? 0 : idx
       });
     });
   });
