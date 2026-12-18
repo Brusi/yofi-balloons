@@ -103,6 +103,16 @@ const TESTIMONIALS = [
     reply: "תודה 🙏🙏 שתהיה שבת שלום 🌸"
   },
   {
+    name: "מישל",
+    initials: "מי",
+    event: "עיצוב בלונים ליום הולדת 43",
+    messages: [
+      "תודה אלופה יצא מהמם",
+      "מרשים מאוד שווה את הכסף"
+    ],
+    reply: "שיהיה מזל טוב וחג שמייח 💫 באהבה 🌸💕"
+  },
+  {
     name: "אסנת פרס גלבוע",
     initials: "אפ",
     event: "עיצוב בלונים והפתעה",
@@ -111,6 +121,25 @@ const TESTIMONIALS = [
       "בוקר טוב, תודה. ההפתעה הייתה מדהימה 💛🩵 יש לך עמוד אינסטגרם?"
     ],
     reply: "באהבה 🤍 איזה משמח! תהנו ושבת שלום 💫"
+  }
+];
+
+const TESTIMONIAL_SCREENSHOTS = [
+  {
+    src: "assets/images/testimonial-yaakov.jpg",
+    alt: "צילום מסך וואטסאפ מיעקב סודרי – הייתה הפתעה אדירה, תודה רבה יצא מושלם"
+  },
+  {
+    src: "assets/images/testimonial-michelle.jpg",
+    alt: "צילום מסך וואטסאפ ממישל עם תמונת עיצוב הבלונים – תודה אלופה יצא מהמם, מרשים מאוד שווה את הכסף"
+  },
+  {
+    src: "assets/images/testimonial-osnat-1.jpg",
+    alt: "צילום מסך וואטסאפ מאסנת פרס גלבוע – וואאווווו יפית אין מילים, תודה רבה"
+  },
+  {
+    src: "assets/images/testimonial-osnat-2.jpg",
+    alt: "צילום מסך וואטסאפ המשך מאסנת פרס גלבוע – ההפתעה הייתה מדהימה, יש לך עמוד אינסטגרם?"
   }
 ];
 
@@ -188,21 +217,29 @@ function initTestimonials() {
       dot.setAttribute("aria-label", `המלצה ${idx + 1} – ${item.name}`);
       dot.setAttribute("aria-selected", String(idx === activeIndex));
       dot.addEventListener("click", () => {
-        goTo(idx);
+        if (idx === activeIndex) return;
+        const direction = idx > activeIndex ? "left" : "right";
+        goTo(idx, direction);
         restartAuto();
       });
       dotsWrap.appendChild(dot);
     });
   }
 
-  function renderSlide() {
+  function renderSlide(direction = null) {
     const item = TESTIMONIALS[activeIndex];
     const bubblesHtml = item.messages
       .map((msg) => `<div class="wa-bubble wa-bubble-client">${msg}</div>`)
       .join("");
+    const animClass =
+      direction === "left"
+        ? " slide-from-left"
+        : direction === "right"
+          ? " slide-from-right"
+          : "";
 
     viewport.innerHTML = `
-      <article class="testimonial-card">
+      <article class="testimonial-card${animClass}">
         <div class="wa-card-header">
           <div class="wa-client-info">
             <div class="wa-avatar" aria-hidden="true">${item.initials}</div>
@@ -222,14 +259,14 @@ function initTestimonials() {
     renderDots();
   }
 
-  function goTo(idx) {
+  function goTo(idx, direction = "left") {
     activeIndex = (idx + TESTIMONIALS.length) % TESTIMONIALS.length;
-    renderSlide();
+    renderSlide(direction);
   }
 
   function startAuto() {
     stopAuto();
-    autoTimer = window.setInterval(() => goTo(activeIndex + 1), 6500);
+    autoTimer = window.setInterval(() => goTo(activeIndex + 1, "left"), 6500);
   }
 
   function stopAuto() {
@@ -245,12 +282,12 @@ function initTestimonials() {
   }
 
   prevBtn?.addEventListener("click", () => {
-    goTo(activeIndex - 1);
+    goTo(activeIndex - 1, "right");
     restartAuto();
   });
 
   nextBtn?.addEventListener("click", () => {
-    goTo(activeIndex + 1);
+    goTo(activeIndex + 1, "left");
     restartAuto();
   });
 
@@ -307,9 +344,9 @@ function initGalleryModal() {
     }
   }
 
-  function openModal({ title, desc, images }) {
+  function openModal({ title, desc, images, startIndex = 0 }) {
     currentImages = images;
-    currentIdx = 0;
+    currentIdx = Math.max(0, Math.min(startIndex, images.length - 1));
     titleEl.textContent = title;
     descEl.textContent = desc || "";
     waCta.setAttribute("href", buildWhatsAppUrl());
@@ -346,6 +383,19 @@ function initGalleryModal() {
         title,
         desc,
         images: [{ src, alt: title }]
+      });
+    });
+  });
+
+  // Authentic WhatsApp testimonial screenshots
+  document.querySelectorAll("[data-testimonial-shot]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const idx = Number.parseInt(btn.getAttribute("data-testimonial-shot") || "0", 10);
+      openModal({
+        title: "מה לקוחות אומרים עלי",
+        desc: "צילומי מסך אמיתיים מהודעות וואטסאפ של לקוחות",
+        images: TESTIMONIAL_SCREENSHOTS,
+        startIndex: Number.isNaN(idx) ? 0 : idx
       });
     });
   });
